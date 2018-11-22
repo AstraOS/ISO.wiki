@@ -5,9 +5,10 @@ https://docs.google.com/document/d/13YxI3_HfWVaRFCvPYpuvaIyk51J1u1GPxGWg5WSjW4s/
 
 
 Leyenda :
-GF1-Jefe de sala
-GF2-Gestor de almacen
-GF3-Gestor de cocina
-GF4-Camarero mesa
+GF1-Jefe de sala;
+GF2-Gestor de almacen;
+GF3-Gestor de cocina;
+GF4-Camarero mesa;
 GF5- Camarero gestiones
+
 Los numeros de las etapas  del PUd representan minutos.
