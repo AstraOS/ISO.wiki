@@ -6,4 +6,12 @@ Informes CheckStyle v1.0 --> https://drive.google.com/open?id=1l6E2QBmxZ8dI9J5hJ
 
 Informes FindBugs v1.0 --> https://drive.google.com/open?id=1FyWEZJbXtJLVfdqkJBEgJ30oFCv-MA42                     
 
-Informes PMD v1.0 --> https://drive.google.com/open?id=1jal6f6U9XftNtCCgKCYYOQsrzvZwf_x1                     
+Informes PMD v1.0 --> https://drive.google.com/open?id=1jal6f6U9XftNtCCgKCYYOQsrzvZwf_x1
+
+Informes CheckStyle v1.2 --> https://drive.google.com/open?id=1jskt5MBGAlB9GvS03Gu9Ps0YP9or54VU  
+
+Informes FindBugs v1.2 --> https://drive.google.com/open?id=1sRHRJyEnjQDohnDbv7DCW-aY5h7ofQfm
+
+Informes PMD v1.2 --> https://drive.google.com/open?id=1IE-kEYbKiUyPVcVpJ8MKuGZfiF4MzFXU
+
+                  
